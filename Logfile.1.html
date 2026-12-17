@@ -54,27 +54,57 @@ function getParams() {
 <button                 onclick="window.location.assign( 'Index.html' )">Back to Main Page</button>
 <button                 onclick="history.back()">Back to Previous Page</button>
 <body onload="MyOnLoadFunction();" style="background-color:white;">
-<h1> Logfile(Hier) - Generated: Thu Dec 17 07:19:19 CET 2026 </h1>
+<h1> Logfile(Hier) - Generated: Thu Dec 17 14:24:51 CET 2026 </h1>
 <p> </p>
-<h2> File: update-all.20261216.log - ( <a href="Logfile.2.html" >precedent</a> / <a href="Logfile.0.html" >suivant</a> ) : (<a href="NASLogfile.1.html" >NAS</a>)</h2>
+<h2> File: update-all.20261217-0.log - ( <a href="Logfile.2.html" >precedent</a> / <a href="Logfile.0.html" >suivant</a> ) : (<a href="NASLogfile.1.html" >NAS</a>)</h2>
 <p>  </p>
 <h3> Information/Warnings/Errors </h3>
-<h4 style="color:green">RUNNING NIGHTJOB on Pierres-MacBook-Pro-2.local TODAY=Wed Dec 16 05:00:00 CET 2026</h4>
-<h4 style="color:dark gray;background-color:orange">Trouble: Missing or Late Portfolio Statement: Bank=HSBC Account=01910 Type=Stock Date=15/11/2026 => Days=31</h4>
-<h4 style="color:dark gray;background-color:orange">Trouble: Missing or Late Portfolio Statement: Bank=HSBC Account=01911 Type=Stock Date=15/11/2026 => Days=31</h4>
-<h4 style="color:dark gray;background-color:orange">Trouble: Missing or Late Portfolio Statement: Bank=HSBC Account=42453 Type=Stock Date=15/11/2026 => Days=31</h4>
-<h4 style="color:dark gray;background-color:orange">Trouble: Missing or Late Portfolio Statement: Bank=HSBC Account=66656 Type=Stock Date=15/11/2026 => Days=31</h4>
-<h4 style="color:dark gray;background-color:orange">Trouble: Missing or Late Portfolio Statement: Bank=HS Account=00401 Type=Stock Date=15/11/2026 => Days=31</h4>
+<h4 style="color:green">RUNNING NIGHTJOB on Pierres-MacBook-Pro-2.local TODAY=Thu Dec 17 06:50:00 CET 2026</h4>
+<h4 style="color:white;background-color:black">ERROR converting PDF to ASCII: Removing File=data/text/remboursement-20261214-1881200061251503-PIERRE_DUQUESNOY_page.txt</h4>
+<h4 style="color:white;background-color:black">Trouble generating all transaction files. Please rerun at ../workspace/MakeTransactions.pl line 144, <FILE> line 23776.</h4>
+<h4 style="color:white;background-color:black">Adding Weight for Key=Prime de remboursement</h4>
+<h4 style="color:white;background-color:black">BAD TOTAL QUANTITY ACHAT for Isin=FR0014000YT4</h4>
+<h4 style="color:white;background-color:black">BAD TOTAL QUANTITY ACHAT for Isin=FR0014000YT4 . DONE</h4>
+<h4 style="color:white;background-color:black">TROUBLE0: Isin=FR0014000YT4 Type=OBLIG. Symbol=AKUO ENERGY 4.25%20-151226 Quantity=-100000(UNDEF) not found with previous positions Ops=2</h4>
+<h4 style="color:white;background-color:black">Please add to data/QtyExpense.txt: CIC,100961881200061251503,FR0014000YT4,YYYYMMDD,-100000     # TROUBLE0 2026/12/17</h4>
+<h4 style="color:white;background-color:black">TROUBLE: PositionQty(=-100000) becoming Negative for ISIN=FR0014000YT4</h4>
 <h4 style="color:green">IFI(2026)=9065</h4>
-<h4 style="color:green">IRPP(2026)=19301</h4>
-<h4 style="color:green">16/12/2026 | FR: AUM = 4,780,985 EUR</h4>
-<h4 style="color:green">16/12/2026 | FR: P&L = +21.4 %</h4>
-<h4 style="color:green">16/12/2026 | US: AUM = 5,787,403 USD</h4>
-<h4 style="color:green">16/12/2026 | US: P&L = +6.5 %</h4>
-<h4 style="color:green">16/12/2026 | EUR = 1.0733 USD</h4>
-<h4 style="color:green">16/12/2026 | AUM = 10,173,144 EUR</h4>
-<h4 style="color:green">16/12/2026 | P&L = +13.0 %</h4>
-<h4 style="color:green">RUNNING NIGHTJOB on Pierres-MacBook-Pro-2.local TODAY=Wed Dec 16 05:28:45 CET 2026 -- DONE</h4>
+<h4 style="color:dark gray;background-color:orange">URL not working or not used: File=data/WWW/Boursorama.txt Source=Boursorama Isin=FR0014000YT4 URL=https://www.boursorama.com/bourse/obligations/cours/1rPFR0014000YT4/</h4>
+<h4 style="color:white;background-color:red">To check Config File generated corrections: diff data/WWW/Boursorama.tmp <(cat data/WWW/Boursorama.txt | sort)</h4>
+<h4 style="color:white;background-color:red">To validate corrections for Config File: mv data/WWW/Boursorama.tmp data/WWW/Boursorama.txt</h4>
+<h4 style="color:white;background-color:black">Isin NOT USED(3): Isin=FR0014000YT4 Url=https://www.boursorama.com/bourse/obligations/cours/1rPFR0014000YT4/. TO REMOVE: grep -v "^FR0014000YT4," data/WWW/Boursorama.txt > data/WWW/Boursorama.tmp; mv data/WWW/Boursorama.tmp data/WWW/Boursorama.txt</h4>
+<h4 style="color:white;background-color:black">Isin NOT USED: Cleaning Up URL ConfigFile=data/WWW/Boursorama.txt Backup=data/WWW/Boursorama.old ISINS=FR0014000YT4. Please Check Config=data/WWW/Boursorama.txt</h4>
+<h4 style="color:white;background-color:black">Transfer: CIC 100961881200061251503 Avis_Divers_Titres XFER_51503_20201215 20201215</h4>
+<h4 style="color:white;background-color:black">Transaction: CIC 100961881200061251503 Avis_Divers_Titres 34826OT001325O00 FR0014000YT4 20261215 REMBOURSEMENT FINAL ACTION AKUO ENERGY 4.25%20-151226</h4>
+<h4 style="color:green">IRPP(2026)=19304</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-makeimpot 2019</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-makeimpot 2020</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-makeimpot 2021</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-makeimpot 2022</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-makeimpot 2023</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-maketax 2019</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-maketax 2020</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-maketax 2021</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-maketax 2022</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-maketax 2023</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-maketax 2024</h4>
+<h4 style="color:white;background-color:black">FOUND DIFFERENCE FOR : check-maketax 2025</h4>
+<h4 style="color:green">17/12/2026 | FR: AUM = 4,658,765 EUR</h4>
+<h4 style="color:green">17/12/2026 | FR: P&L = +21.0 %</h4>
+<h4 style="color:green">17/12/2026 | US: AUM = 5,778,360 USD</h4>
+<h4 style="color:green">17/12/2026 | US: P&L = +5.5 %</h4>
+<h4 style="color:green">17/12/2026 | EUR = 1.0704 USD</h4>
+<h4 style="color:green">17/12/2026 | AUM = 10,057,084 EUR</h4>
+<h4 style="color:green">17/12/2026 | P&L = +12.2 %</h4>
+<h4 style="color:green">RUNNING NIGHTJOB on Pierres-MacBook-Pro-2.local TODAY=Thu Dec 17 07:20:25 CET 2026 -- DONE</h4>
+<p>  </p>
+<h3> GIT </h3>
+<h4 style="color:white;background-color:black">	modified:   data/WWW/Boursorama.txt</h4>
+<h4 style="color:dark gray;background-color:orange"> M data/WWW/Boursorama.txt</h4>
+<h4 style="color:dark gray;background-color:orange">cd ~/projects/Transactions; git add data/WWW/Boursorama.txt</h4>
+<p>  </p>
+<h3> CVS </h3>
+<h4 style="color:white;background-color:black">M data/WWW/Boursorama.txt</h4>
 <p>  </p>
 </body>
 <script> 
