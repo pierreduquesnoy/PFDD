@@ -54,12 +54,12 @@ function getParams() {
 <button                 onclick="window.location.assign( 'Index.html' )">Back to Main Page</button>
 <button                 onclick="history.back()">Back to Previous Page</button>
 <body onload="MyOnLoadFunction();" style="background-color:white;">
-<h1> Logfile(Aujourd'hui) - Generated: Fri Jan  1 05:44:32 CET 2027 </h1>
+<h1> Logfile(Aujourd'hui) - Generated: Sat Jan  2 05:27:21 CET 2027 </h1>
 <p> </p>
-<h2> File: update-all.20270101.log - ( <a href="Logfile.1.html" >precedent</a> / suivant ) : (<a href="NASLogfile.0.html" >NAS</a>)</h2>
+<h2> File: update-all.20270102.log - ( <a href="Logfile.1.html" >precedent</a> / suivant ) : (<a href="NASLogfile.0.html" >NAS</a>)</h2>
 <p>  </p>
 <h3 style="" > Information/Warnings/Errors </h3>
-<h4 style=" color:green">RUNNING NIGHTJOB on Pierres-MacBook-Pro-2.local TODAY=Fri Jan  1 05:00:00 CET 2027</h4>
+<h4 style=" color:green">RUNNING NIGHTJOB on Pierres-MacBook-Pro-2.local TODAY=Sat Jan  2 05:00:00 CET 2027</h4>
 <h4 style=" color:white;background-color:black">makeUrlFromFile: Dir=/Users/pierreduquesnoy/mounts/DONNEES/Fiscalite/2026/Alister : No File found for Mask=*Calcul_IR_2026*.pdf FOUND</h4>
 <h4 style=" color:white;background-color:black">Resouce not found Key=|EuroRate-01/01/2026|</h4>
 <h4 style=" color:white;background-color:black">Resouce not found Key=|EuroRate-31/12/2026|</h4>
@@ -76,13 +76,31 @@ function getParams() {
 <h4 style=" color:white;background-color:black">Warning: Bien=SaintTrophime: Estimation_2026 Not specified: trying prior year value</h4>
 <h4 style=" color:white;background-color:black">Warning: Bien=SaintTrophime: TaxeFonciere_2026 Not specified: trying prior year value</h4>
 <h4 style=" color:white;background-color:black">IFI(2026) = 9,065 EUR</h4>
-<h4 style=" color:white;background-color:black">Use of uninitialized value $foncier_brut_y1 in multiplication (*) at /Users/pierreduquesnoy/projects/Patrimoine/workspace/modules/IRPP/IRPP.pm line 494.</h4>
-<h4 style=" color:white;background-color:black">Illegal division by zero at /Users/pierreduquesnoy/projects/Patrimoine/workspace/modules/IRPP/IRPP.pm line 538.</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= - MIN( ~reduction_impot_dons + ~reduction_impot_revenus_etrangers, ~impot_avant_reductions)| => |= - MIN( 0 + UNDEF, -1483)|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= ~impot_avant_reductions + ~reduction_impot| => |= -1483 + UNDEF|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= IF( 0, 1, ~poids_des_revenus_etrangers_calcule )| => |= IF( 0, 1, UNDEF )|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= ~cehr * ~poids_des_revenus_etrangers| => |= 0 * UNDEF|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= ~poids_des_revenus_etrangers_calcule| => |= UNDEF|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= ~cdhr * ~poids_des_revenus_etrangers| => |= 0 * UNDEF|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= - ( ~credit_CEHR_revenus_etrangers + ~credit_CDHR_revenus_etrangers + ~credit_mobilier_etranger + ~credit_IR_revenus_etrangers + ~prelevement_non_liberatoire_deja_verse + ~credit_emploi_salarie_a_domicile )| => |= - ( UNDEF + UNDEF + 0 + 0 + 0 + 0 )|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= ~impot_apres_reductions + ~impot_proportionnel + ~cehr + ~cdhr + ~credits_impot| => |= UNDEF + 0 + 0 + 0 + UNDEF|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= ~total_impot_sur_revenu_net + ~ir_avance_percue + ~ir_retenue_a_la_source + ~ir_acomptes_preleves_banque + ~avance_emploi_domicile| => |= UNDEF + 0 + 0 + 0 + 0|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= ~solde_ir + ~solde_cs| => |= UNDEF + 0|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= MAX( ~solde, 0 )| => |= MAX( UNDEF, 0 )|</h4>
+<h4 style=" color:white;background-color:black">SpreadSheet::Parser::expandFormula: Trouble Expanding Formula=|= ABS( MIN( ~solde, 0 ) )| => |= ABS( MIN( UNDEF, 0 ) )|</h4>
+<h4 style=" color:white;background-color:black">IRPP::CalculationHtmlTable::MyFormat: TROUBLE with Computed Value:V=0 (Reference: V1=UNDEF) STR=0 (STR1=UNDEF) TT=Reduction d'impot Revenus Etrangers T=Reference Diff=UNDEF</h4>
+<h4 style=" color:white;background-color:black">IRPP::CalculationHtmlTable::MyFormat: TROUBLE with Computed Value:V=1483 (Reference: V1=UNDEF) STR=1 483 (STR1=UNDEF) TT=Reduction d'impot T=Reference Diff=UNDEF</h4>
+<h4 style=" color:white;background-color:black">IRPP::CalculationHtmlTable::MyFormat: TROUBLE with Computed Value:V=0 (Reference: V1=UNDEF) STR=0 (STR1=UNDEF) TT= T=Reference Diff=UNDEF</h4>
+<h4 style=" color:white;background-color:black">IRPP::CalculationHtmlTable::MyFormat: TROUBLE with Computed Value:V=0 (Reference: V1=UNDEF) STR=0 (STR1=UNDEF) TT=Credit de CEHR sur les revenus etrangers T=Reference Diff=UNDEF</h4>
+<h4 style=" color:white;background-color:black">IRPP::CalculationHtmlTable::MyFormat: TROUBLE with Computed Value:V=0 (Reference: V1=UNDEF) STR=0 (STR1=UNDEF) TT=Credit de CDHR sur les revenus etrangers T=Reference Diff=UNDEF</h4>
+<h4 style=" color:white;background-color:black">IRPP::CalculationHtmlTable::MyFormat: TROUBLE with Computed Value:V=0 (Reference: V1=UNDEF) STR=0 (STR1=UNDEF) TT=Total Credits d'impots T=Reference Diff=UNDEF</h4>
+<h4 style=" color:white;background-color:black">IRPP::CalculationHtmlTable::MyFormat: TROUBLE with Computed Value:V=0 (Reference: V1=UNDEF) STR=0 (STR1=UNDEF) TT=Total de l'impot sur le revenu net T=Reference Diff=UNDEF</h4>
+<h4 style=" color:white;background-color:black">IRPP::CalculationHtmlTable::MyFormat: TROUBLE with Computed Value:V=0 (Reference: V1=UNDEF) STR=0 (STR1=UNDEF) TT=Solde IR T=Reference Diff=UNDEF</h4>
+<h4 style=" color:white;background-color:black">IRPP::CalculationHtmlTable::MyFormat: TROUBLE with Computed Value:V=0 (Reference: V1=UNDEF) STR=0 (STR1=UNDEF) TT=Solde Total T=Reference Diff=UNDEF</h4>
 <h4 style=" color:white;background-color:black">Warning: Bien=Emilie: Emprunts_2026 Not specified: using Value=0</h4>
 <h4 style=" color:white;background-color:black">Warning: Bien=Megeve: TaxeFonciere_2026 Not specified: using Value=0</h4>
 <h4 style=" color:white;background-color:black">Warning: Bien=SaintTrophime: TaxeFonciere_2026 Not specified: using Value=0</h4>
 <h4 style=" color:green">IFI(2027) = 9,612 EUR</h4>
-<h4 style=" color:white;background-color:black">Abstract::Driver(123): Trouble Directory=/Users/pierreduquesnoy/mounts/DONNEES/Fiscalite/Impots.gouv/2028 does not exist</h4>
 <h4 style=" color:orange">Taxs(2026): Missing Charity for Year=2026: using Charity=0</h4>
 <h4 style=" color:orange">Taxs(2026): Missing Tax Adjust for Year=2026: using Tax Adjust=0</h4>
 <h4 style=" color:orange">Taxs(2026): Missing Real Estate Tax for Year=2026: using Real Estate Tax=5000</h4>
@@ -102,132 +120,21 @@ function getParams() {
 <h4 style=" color:white;background-color:red">To check Config File generated corrections: diff data/WWW/Poems.tmp <(cat data/WWW/Poems.txt | sort)</h4>
 <h4 style=" color:white;background-color:red">To validate corrections for Config File: mv data/WWW/Poems.tmp data/WWW/Poems.txt</h4>
 <h4 style=" color:white;background-color:black">Illegal division by zero at /Users/pierreduquesnoy/projects/Transactions/workspace/modules/CIC/Rate.pm line 626, <FILE> line 21510.</h4>
-<h4 style=" color:white;background-color:black">diff: test/MakeImpot_2026.txt: No such file or directory</h4>
 <h4 style=" color:white;background-color:black">IRPP(2026) = 19,305 EUR</h4>
+<h4 style=" color:green">IRPP(2027) = 0 EUR</h4>
 <h4 style=" color:white;background-color:black">IRS(2026) = 184,993 USD</h4>
-<h4 style=" color:white;background-color:black">< Average USD Rate=1.1467</h4>
-<h4 style=" color:white;background-color:black">> Average USD Rate=1.1457</h4>
-<h4 style=" color:white;background-color:black">4,11c4,11</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement2 : Statement2_Salary => 49193.43</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: Salary=49193.43</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement0 : Statement0_Interest => 319562.65</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement1 : Statement1_OrdinaryDividends => 299646.486621</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement1 : Statement1_QualifiedDividends => 297932.486621</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::ScheduleB : ScheduleB_Interest => 319562.65</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::ScheduleB : ScheduleB_OrdinaryDividends => 299646.486621</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::ScheduleB : ScheduleB_QualifiedDividends => 297932.486621</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement2 : Statement2__Salary => 49150.53</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: Salary=49150.53</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement0 : Statement0__Interest => 319562.65</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement1 : Statement1__OrdinaryDividends => 299408.759991</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement1 : Statement1__QualifiedDividends => 297694.759991</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::ScheduleB : ScheduleB__Interest => 319562.65</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::ScheduleB : ScheduleB__OrdinaryDividends => 299408.759991</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::ScheduleB : ScheduleB__QualifiedDividends => 297694.759991</h4>
-<h4 style=" color:white;background-color:black">13,25c13,25</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: Qualified Dividends=297932.486621</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: Ordinary Dividends=299646.486621</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form8949 : Form8949_LongTermCosts => 510453.16</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form8949 : Form8949_LongTermPnl => 129618.77</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form8949 : Form8949_LongTermProceeds => 640071.93</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form8949 : Form8949_ShortTermCosts => 292215.49</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form8949 : Form8949_ShortTermPnl => -28153.59</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form8949 : Form8949_ShortTermProceeds => 264061.9</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement20 : Statement20_Straddle => 1262</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form6781 : Form6781_LongTermStraddle => 757.2</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form6781 : Form6781_ShortTermStraddle => 504.8</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::ScheduleD : ScheduleD_ScheduleD_LongTermCapitalGain => 1666345.97</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::ScheduleD : ScheduleD_ScheduleD_ShortTermCapitalGain => -976266.79</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: Qualified Dividends=297694.759991</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: Ordinary Dividends=299408.759991</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form8949 : Form8949__LongTermCosts => 510453.16</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form8949 : Form8949__LongTermPnl => 129618.77</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form8949 : Form8949__LongTermProceeds => 640071.93</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form8949 : Form8949__ShortTermCosts => 292215.49</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form8949 : Form8949__ShortTermPnl => -28153.59</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form8949 : Form8949__ShortTermProceeds => 264061.9</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement20 : Statement20__Straddle => 1262</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form6781 : Form6781__LongTermStraddle => 757.2</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form6781 : Form6781__ShortTermStraddle => 504.8</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::ScheduleD : ScheduleD__LongTermCapitalGain => 1666345.97</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::ScheduleD : ScheduleD__ShortTermCapitalGain => -976266.79</h4>
-<h4 style=" color:white;background-color:black">27,38c27,38</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement11 : Statement11_OtherGains => 247718</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form4797 : Form4797_Form4797_OtherGains => 247718</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement10 : Statement10_IncomeFromPartnerShips => -236210</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::ScheduleE : ScheduleE_ScheduleE_IncomeFromPartnerShips => -236210</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement12 : Statement12_Foreign_Salary => 49193.43</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form2555 : Form2555_Form2555_ForeignIncome => 49193.43</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement21 : Statement21_NonBusinessIncome => 690079.18</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form461 : Form461_Form461_LimitationOnBusinessLoss => 637508</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Schedule1 : Schedule1_Schedule1_AdditionalIncome => -675193.43</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: Additional income from Schedule 1=-675193.43</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: adjusted gross income=683288.316621</h4>
-<h4 style=" color:white;background-color:black">< IRS::IRS Recording Value: Key=AdjustedGrossIncome Value=683288.316621</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement11 : Statement11__OtherGains => 247718</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form4797 : Form4797__OtherGains_Form4797 => 247718</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement10 : Statement10__IncomeFromPartnerShips => -236210</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::ScheduleE : ScheduleE__IncomeFromPartnerShips_ScheduleE => -236210</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement12 : Statement12__ForeignSalary => 49150.53</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form2555 : Form2555__ForeignSalary_Form2555 => 49150.53</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement21 : Statement21__NonBusinessIncome => 690079.18</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form461 : Form461__ExcessOnBusinessLoss => 637508</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Schedule1 : Schedule1__AdditionalIncome => -37642.53</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: Additional income from Schedule 1=-37642.53</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: adjusted gross income=1320558.589991</h4>
-<h4 style=" color:white;background-color:black">> IRS::IRS Recording Value: Key=AdjustedGrossIncome Value=1320558.589991</h4>
-<h4 style=" color:white;background-color:black">40,46c40,46</h4>
-<h4 style=" color:white;background-color:black">< IRS::IRS Recording Value: Key=TaxableIncome Value=650188.316621</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: Taxable Income=650188.316621</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Worksheet1 : Worksheet1_ForeignEarnedIncomeTax => 95368</h4>
-<h4 style=" color:white;background-color:black">< IRS::IRS Recording Value: Key=Tax Value=95368</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: Tax=95368</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form1116 : Form1116_Form1116_ForeignTaxCredit => 0</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Schedule3 : Schedule3_Schedule3_ForeignTaxCredit => 0</h4>
-<h4 style=" color:white;background-color:black">> IRS::IRS Recording Value: Key=TaxableIncome Value=1287458.589991</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: Taxable Income=1287458.589991</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Worksheet1 : Worksheet1__ForeignEarnedIncomeTax => 184993</h4>
-<h4 style=" color:white;background-color:black">> IRS::IRS Recording Value: Key=Tax Value=184993</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: Tax=184993</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form1116 : Form1116__ForeignTaxCredit_Form1116 => 0</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Schedule3 : Schedule3__ForeignTaxCredit_Schedule3 => 0</h4>
-<h4 style=" color:white;background-color:black">48,54c48,54</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: Line 22:  Value = 95368</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement19 : Statement19_ModifiedAdjustedGrossIncome => 732481.746621</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Form8960 : Form8960_NetInvestmentIncomeTax => -13280</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: Line 23:  Value = -13280</h4>
-<h4 style=" color:white;background-color:black">< IRS::Form1040 Year=2026: Line 24:  Value = 82088</h4>
-<h4 style=" color:white;background-color:black">< IRS::IRS Recording Value: Key=TotalTax Value=82088</h4>
-<h4 style=" color:white;background-color:black">< IRS::Document(107): Correction not specified YET for IRS::Statement4 : Statement4_EstimatedPayments => 0</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: Line 22:  Value = 184993</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement19 : Statement19__ModifiedAdjustedGrossIncome => 1369709.119991</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Form8960 : Form8960__NetInvestmentIncomeTax => -37504</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: Line 23:  Value = -37504</h4>
-<h4 style=" color:white;background-color:black">> IRS::Form1040 Year=2026: Line 24:  Value = 147489</h4>
-<h4 style=" color:white;background-color:black">> IRS::IRS Recording Value: Key=TotalTax Value=147489</h4>
-<h4 style=" color:white;background-color:black">> IRS::Document(110): Correction not specified YET for IRS::Statement4 : Statement4__EstimatedPayments => 0</h4>
-<h4 style=" color:white;background-color:black">< IRS::Statement3 Year=2026 Foreign Earned Income Tax =95368</h4>
-<h4 style=" color:white;background-color:black">> IRS::Statement3 Year=2026 Foreign Earned Income Tax =184993</h4>
-<h4 style=" color:white;background-color:black">FOUND DIFFERENCE FOR : check-makeimpot 2025</h4>
-<h4 style=" color:white;background-color:black">FOUND DIFFERENCE FOR : check-maketax 2026</h4>
-<h4 style=" color:green">01/01/2027 | FR: AUM = 4,934,365 EUR</h4>
-<h4 style=" color:green">01/01/2027 | FR: P&L = +24.8 %</h4>
-<h4 style=" color:green">01/01/2027 | US: AUM = 5,794,073 USD</h4>
-<h4 style=" color:green">01/01/2027 | US: P&L = +6.7 %</h4>
-<h4 style=" color:green">01/01/2027 | EUR = 1.0585 USD</h4>
-<h4 style=" color:green">01/01/2027 | AUM = 10,408,218 EUR</h4>
-<h4 style=" color:green">01/01/2027 | P&L = +14.6 %</h4>
+<h4 style=" color:green">02/01/2027 | FR: AUM = 4,935,004 EUR</h4>
+<h4 style=" color:green">02/01/2027 | FR: P&L = +24.9 %</h4>
+<h4 style=" color:green">02/01/2027 | US: AUM = 5,794,045 USD</h4>
+<h4 style=" color:green">02/01/2027 | US: P&L = +6.7 %</h4>
+<h4 style=" color:green">02/01/2027 | EUR = 1.0585 USD</h4>
+<h4 style=" color:green">02/01/2027 | AUM = 10,408,831 EUR</h4>
+<h4 style=" color:green">02/01/2027 | P&L = +14.6 %</h4>
 <p style="" >  </p>
 <h3 style="" > GIT </h3>
-<h4 style=" color:dark gray;background-color:orange"> M Taxes/USA.2026.organizer</h4>
-<h4 style=" color:dark gray;background-color:orange"> M Taxes/USA.2026.txt</h4>
-<h4 style=" color:dark gray;background-color:orange"> M data/BiensNonLiquides.PFDD.txt</h4>
-<h4 style=" color:white;background-color:black">cd ~/projects/Patrimoine; git add data/BiensNonLiquides.PFDD.txt</h4>
-<h4 style=" color:dark gray;background-color:orange">cd ~/projects/Transactions; git add Taxes/USA.2026.organizer Taxes/USA.2026.txt</h4>
 <h4 style=" color:white;background-color:black">fatal: pathspec 'Taxes/ACTIONS.FRANCE.2027.txt' did not match any files</h4>
 <p style="" >  </p>
 <h3 style="" > CVS </h3>
-<h4 style=" color:white;background-color:black">M data/BiensNonLiquides.PFDD.txt</h4>
 <h4 style=" color:white;background-color:black">cvs [commit aborted]: correct above errors first!</h4>
 <h4 style=" color:white;background-color:black">cvs commit: nothing known about `Taxes/ACTIONS.FRANCE.2027.txt'</h4>
 <h4 style=" color:white;background-color:black">cvs commit: nothing known about `Taxes/ACTIONS.USA.2027.txt'</h4>
